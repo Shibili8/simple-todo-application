@@ -43,3 +43,36 @@
     margin-left: 32px;
   }
 }
+.save {
+  color: #2f78d6;
+  border: 1px solid #2f78d6;
+}
+.edit{
+  color: #0e5e21;
+  border: 1px solid #0e5e21;
+}
+
+.item-container {
+  width: 85%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.edit-text {
+  color: #000000;
+  font-family: 'Roboto';
+  font-size: 16px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: transparent;
+  width: 80%;
+}
+
+@media screen and (min-width: 768px) {
+  .edit-text {
+    font-size: 24px;
+  }
+}
+.save-btn {
+}
